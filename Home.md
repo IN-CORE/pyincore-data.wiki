@@ -1,1 +1,2 @@
-Welcome to the pyincore-data wiki!
+* [pyincore‐data: Release Notes for Maintainers](https://github.com/IN-CORE/pyincore-data/wiki/pyincore%E2%80%90data:-Release-Notes-for-Maintainers)
+* [IN‐CORE Developer Setup](https://github.com/IN-CORE/pyincore-data/wiki/IN%E2%80%90CORE-Developer-Setup)
